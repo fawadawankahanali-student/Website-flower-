@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Islamabad Gift Flowers — Fresh Flowers Delivery in Islamabad & Rawalpindi | Order Online</title>
+<meta name="description" content="Order fresh flower bouquets, roses, cakes & gift baskets online in Islamabad & Rawalpindi. 24 Hour Delivery. Call / WhatsApp 0310-1517218">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:#FFFBF7;color:#1C1917;line-height:1.5}
+h1,h2,.logo b{font-family:'Playfair Display',Georgia,serif}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;border:0}
+.w{max-width:1200px;margin:auto;padding:0 16px}
+.top{background:#14532D;color:#fff;font-size:13px;padding:8px 0;text-align:center}
+header{position:sticky;top:0;z-index:40;background:#FFFBF7f2;border-bottom:1px solid #ffe4e6;backdrop-filter:blur(6px)}
+.hd{display:flex;align-items:center;gap:12px;padding:12px 16px;max-width:1200px;margin:auto}
+.logo{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.logo i{width:42px;height:42px;border-radius:14px;background:#BE123C;display:grid;place-items:center;font-style:normal;font-size:22px}
+.logo b{color:#14532D;font-size:17px;line-height:1.1}
+.search{flex:1;min-width:0}
+.search input{width:100%;border:1px solid #e7e5e4;border-radius:99px;padding:10px 16px;font-size:14px;outline:0;background:#fff}
+.cartbtn{position:relative;background:#BE123C;color:#fff;border-radius:99px;padding:10px 16px;font-weight:600;font-size:14px}
+.cartbtn span{position:absolute;top:-6px;right:-4px;background:#14532D;border-radius:99px;font-size:11px;min-width:20px;height:20px;display:grid;place-items:center}
+.hero{background:linear-gradient(135deg,#14532D,#166534);color:#fff;border-radius:28px;margin-top:20px;padding:40px 28px}
+.hero h1{font-size:clamp(28px,5vw,46px);line-height:1.15}
+.hero p{margin:12px 0 20px;color:#dcfce7;max-width:560px}
+.btn{display:inline-block;background:#fff;color:#14532D;font-weight:700;padding:12px 22px;border-radius:99px;margin-right:8px}
+.btn.g{background:#25D366;color:#fff}
+.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:18px}
+.trust div{background:#fff;border:1px solid #ffe4e6;border-radius:18px;padding:14px;font-size:13px}.trust b{display:block;font-size:14px}
+.bar{display:flex;gap:8px;align-items:center;margin-top:28px;flex-wrap:wrap}
+.chips{display:flex;gap:8px;overflow-x:auto;flex:1;padding-bottom:4px}.chips::-webkit-scrollbar{display:none}
+.chip{white-space:nowrap;padding:8px 16px;border-radius:99px;background:#fff;border:1px solid #e7e5e4;font-size:14px;font-weight:500}
+.chip.on{background:#BE123C;color:#fff;border-color:#BE123C}
+select,input,textarea{font:inherit}
+.sort{border:1px solid #e7e5e4;border-radius:99px;padding:8px 14px;background:#fff;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px;margin-top:18px}
+.card{background:#fff;border:1px solid #ffe4e6;border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.card .im{position:relative;aspect-ratio:4/3;background:#f5f5f4;cursor:pointer}
+.card img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;top:10px;left:10px;background:#BE123C;color:#fff;font-size:11px;font-weight:700;padding:3px 10px;border-radius:99px}
+.cb{padding:14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cb h3{font-size:15px;line-height:1.3}.rt{font-size:12px;color:#78716c}
+.pr b{font-size:18px;color:#BE123C}.pr s{font-size:13px;color:#a8a29e;margin-left:6px}
+.acts{display:flex;gap:6px;margin-top:auto}
+.acts button{flex:1;padding:9px;border-radius:12px;font-weight:600;font-size:13px}
+.add{background:#BE123C;color:#fff}.wa{background:#dcfce7;color:#14532D}
+.ov{position:fixed;inset:0;background:#0007;z-index:50;display:none;align-items:center;justify-content:center;padding:12px}
+.ov.on{display:flex}
+.modal{background:#fff;border-radius:24px;max-width:560px;width:100%;max-height:92vh;overflow:auto;padding:22px;position:relative}
+.x{position:absolute;top:12px;right:14px;background:#f5f5f4;border-radius:99px;width:32px;height:32px;font-size:18px}
+.drawer{justify-content:flex-end;padding:0}.drawer .modal{border-radius:24px 0 0 24px;height:100vh;max-height:100vh;max-width:420px}
+.it{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid #f5f5f4;font-size:14px}
+.it img{width:60px;height:60px;border-radius:12px;object-fit:cover}
+.q button{width:26px;height:26px;border-radius:8px;background:#f5f5f4}
+.row{display:flex;justify-content:space-between;margin:6px 0;font-size:14px}
+.form label{display:block;font-size:12px;font-weight:700;color:#57534e;margin-top:10px}
+.form input,.form select,.form textarea{width:100%;border:1px solid #e7e5e4;border-radius:12px;padding:10px;margin-top:3px;font-size:14px}
+.big{width:100%;background:#BE123C;color:#fff;padding:13px;border-radius:14px;font-weight:700;margin-top:14px;font-size:15px}
+.t3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:20px}
+.t3 div{background:#fff;border:1px solid #ffe4e6;border-radius:22px;padding:20px;font-size:14px;color:#57534e}
+.t3 b{display:block;margin-top:10px;color:#14532D}
+footer{background:#14532D;color:#dcfce7;margin-top:50px;padding:30px 0;font-size:14px;text-align:center}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#1c1917;color:#fff;padding:10px 20px;border-radius:99px;font-size:14px;z-index:60;display:none}
+.empty{text-align:center;color:#78716c;padding:40px;grid-column:1/-1}
+</style>
+</head>
+<body>
+<div class="top">🚚 <b>24 Hour Delivery</b> in Islamabad & Rawalpindi · WhatsApp: 0310-1517218</div>
+<header><div class="hd">
+<a href="#" class="logo"><i>🌸</i><b>Islamabad<br>Gift Flowers</b></a>
+<div class="search"><input id="q" placeholder="Search roses, cakes, bouquets..."></div>
+<button class="cartbtn" onclick="openCart()">🛒 Cart<span id="cc">0</span></button>
+</div></header>
+
+<main class="w">
+<section class="hero">
+<h1>Fresh Flowers Delivered in Islamabad & Rawalpindi</h1>
+<p>Roses, mixed bouquets, cake combos & gift baskets — order online in 2 minutes. Pay Cash on Delivery, JazzCash, EasyPaisa or Bank Transfer.</p>
+<a class="btn" href="#shop">Shop Now</a><a class="btn g" target="_blank" href="https://wa.me/923101517218">WhatsApp Us</a>
+</section>
+<div class="trust">
+<div><b>🚚 24 Hour Delivery</b>All sectors of ISB & RWP</div>
+<div><b>🌹 Fresh Flowers</b>Hand-picked daily</div>
+<div><b>💌 Free Card Message</b>Handwritten with love</div>
+<div><b>💳 Easy Payment</b>COD, JazzCash, EasyPaisa</div>
+</div>
+
+<div class="bar" id="shop"><div class="chips" id="chips"></div>
+<select class="sort" id="sort"><option value="popular">Most Popular</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="rating">Top Rated</option></select></div>
+<div class="grid" id="grid"></div>
+
+<h2 style="text-align:center;color:#14532D;font-size:30px;margin-top:50px">Customers Love Us ❤️</h2>
+<div class="t3">
+<div>“Ordered 24 roses + cake for my sister's birthday. Delivered in 2 hours, fresh & beautiful! Card message was perfect.”<b>Ayesha K. — F-7</b></div>
+<div>“Best flower shop in Islamabad. Prices are same as WhatsApp catalog, no hidden charges. Highly recommended!”<b>Bilal A. — G-11</b></div>
+<div>“Surprise bouquet for my mom on Eid. She cried with happiness. Packaging was premium. Will order again.”<b>Fatima R. — DHA Phase 2</b></div>
+</div>
+</main>
+<footer><div class="w"><b>Islamabad Gift Flowers</b><br>Call / WhatsApp: 0310-1517218 · <a href="https://wa.me/c/923101517218" target="_blank"><u>WhatsApp Catalog</u></a></div></footer>
+
+<!-- Quick view -->
+<div class="ov" id="qv"><div class="modal" id="qvb"></div></div>
+<!-- Cart -->
+<div class="ov drawer" id="cart"><div class="modal">
+<button class="x" onclick="closeAll()">×</button><h2 style="margin-bottom:10px">Your Cart</h2>
+<div id="items"></div><div id="sum"></div></div></div>
+<!-- Checkout -->
+<div class="ov" id="co"><div class="modal">
+<button class="x" onclick="closeAll()">×</button><h2>Checkout</h2>
+<form class="form" id="f" onsubmit="place(event)">
+<label>Your Name<input name="customerName" required></label>
+<label>Your Phone<input name="phone" required type="tel" placeholder="03XX-XXXXXXX"></label>
+<label>Recipient Name<input name="recipientName" required></label>
+<label>Recipient Phone<input name="recipientPhone" required type="tel"></label>
+<label>Sender Name (on card)<input name="senderName"></label>
+<label>Full Address<textarea name="address" required rows="2"></textarea></label>
+<label>Area<select name="area" id="area"></select></label>
+<label>Delivery Date<input name="deliveryDate" type="date" required id="dd"></label>
+<label>Delivery Time<select name="deliveryTime"><option>24 Hour Delivery (ASAP)</option><option>10 AM - 12 PM</option><option>12 PM - 2 PM</option><option>2 PM - 4 PM</option><option>4 PM - 6 PM</option><option>6 PM - 8 PM</option><option>8 PM - 10 PM</option></select></label>
+<label>Payment<select name="paymentMethod"><option>Cash on Delivery</option><option>JazzCash</option><option>EasyPaisa</option><option>Bank Transfer</option></select></label>
+<label>Card Message (Free) 💌<textarea name="cardMessage" rows="2"></textarea></label>
+<label>Notes<textarea name="notes" rows="2"></textarea></label>
+<div class="row" style="margin-top:14px"><b>Total</b><b id="ct"></b></div>
+<button class="big">Place Order on WhatsApp 💬</button>
+</form></div></div>
+<div id="toast"></div>
+
+<script>
+const D={"p":[{"id":1,"name":"Red Roses Bouquet — 12 Pcs","slug":"red-roses-12","category":"Rose Bouquets","price":2499,"oldPrice":3200,"description":"Fresh imported red roses (12 pcs) wrapped in premium paper with baby's breath & greenery. Perfect for birthday, anniversary & 'I love you'. Free card message included.","image":"https://images.pexels.com/photos/11196806/pexels-photo-11196806.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940","rating":"4.9","reviews":342,"badge":"Bestseller","stock":25},{"id":2,"name":"Red Roses Bouquet — 24 Pcs","slug":"red-roses-24","category":"Rose Bouquets","price":3999,"oldPrice":5200,"description":"Double the love — 24 fresh red roses in a lush hand-tied bouquet. Our most ordered bouquet in Islamabad for proposals & anniversaries.","image":"https://images.pexels.com/photos/13306125/pexels-photo-13306125.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940","rating":"4.9","reviews":518,"badge":"Most Ordered","stock":20},{"id":3,"name":"Red Roses Bouquet — 50 Pcs Luxury","slug":"red-roses-50","category":"Rose Bouquets","price":7499,"oldPrice":9500,"description":"Grand 50 roses luxury bouquet — a statement of love. Wrapped in black & gold premium paper with satin ribbon. Ideal for proposals & weddings.","image":"https://images.pexels.com/photos/34730769/pexels-photo-34730769.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940","rating":"5.0","reviews":189,"badge":"Luxury","stock":8},{"id":4,"name":"Pink Roses Bouquet — 12 Pcs","slug":"pink-roses-12","category":"Rose Bouquets","price":2499,"oldPrice":3100,"description":"Soft pink roses symbolising sweetness & admiration. Beautifully arranged with white filler flowers — perfect for friends, sisters & colleagues.","image":"https://images.pexels.com/photos/30891127/pexels-photo-30891127.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940","rating":"4.8","reviews":276,"badge":"New","stock":22},{"id":5,"name":"White Roses & Lilies Bouquet","slug":"white-roses-lilies","category":"Rose Bouquets","price":2799,"oldPrice":3500,"description":"Elegant white roses with fragrant lilies — purity & peace. A classy choice for get-well, sympathy & formal gifting.","image":"https://images.pexels.com/photos/38909725/pexels-photo-38909725.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940","rating":"4.8","reviews":154,"badge":null,"stock":15},{"id":6,"name":"Mixed Roses Bouquet — Red, Pink & White","slug":"mixed-roses","category":"Rose Bouquets","price":2999,"oldPrice":3800,"description":"A colourful mix of red, pink & white roses in one bouquet. Vibrant, joyful & full of life — great for birthdays and celebrations.","image":"https://images.pexels.com/photos/31776894/pexels-photo-31776894.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940","rating":"4.7","reviews":203,"badge":null,"stock":18},{"id":7,"name":"Sunflower Bouquet — 10 Pcs","slug":"sunflower-bouquet","category":"Mixed Bouquets","price":1999,"oldPrice":2600,"description":"Bright sunflowers that bring instant happiness. 10 fresh sunflowers with greenery — best for 'you make me smile' moments.","image":"https://images.pexels.com/photos/29223205/pexels-photo-29223205.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940","rating":"4.8","reviews":167,"badge":"Fresh Today","stock":30},{"id":8,"name":"Lilies Bouquet — Oriental Lilies","slug":"lilies-bouquet","category":"Mixed Bouquets","price":2799,"oldPrice":3400,"description":"Fragrant oriental lilies in pink & white. Long-lasting, elegant & perfect for housewarming and office desks.","image":"https://images.pexels.com/photos/40132749/pexels-photo-40132749.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940","rating":"4.7","reviews":98,"badge":null,"stock":12},{"id":9,"name":"Tulips Bouquet — Imported Tulips","slug":"tulips-bouquet","category":"Mixed Bouquets","price":3299,"oldPrice":4200,"description":"Imported tulips in pink, red & yellow. A rare & premium bouquet in Islamabad — limited stock, order early!","image":"https://images.pexels.com/photos/39720091/pexels-photo-39720091.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940","rating":"4.9","reviews":87,"badge":"Imported","stock":10},{"id":10,"name":"Orchid Bouquet — Premium","slug":"orchid-bouquet","category":"Mixed Bouquets","price":3499,"oldPrice":4500,"description":"Exotic orchids arranged in a premium wrap. Long-lasting beauty for VIP gifting, offices & special occasions.","image":"https://images.pexels.com/photos/31870272/pexels-photo-31870272.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940","rating":"4.8","reviews":76,"badge":"Premium","stock":9},{"id":11,"name":"Carnation Bouquet — Colourful","slug":"carnation-bouquet","category":"Mixed Bouquets","price":1799,"oldPrice":2300,"description":"Colourful carnations that last long & look fresh for days. Budget-friendly & cheerful — best value bouquet.","image":"https://images.pexels.com/photos/32740383/pexels-photo-32740383.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940","rating":"4.6","reviews":143,"badge":"Value Pick","stock":28},{"id":12,"name":"Mixed Seasonal Bouquet","slug":"mixed-seasonal","category":"Mixed Bouquets","price":2299,"oldPrice":2900,"description":"Best of the season — roses, carnations, lilies & fillers mixed by our florist daily. Always fresh, always different.","image":"https://images.pexels.com/photos/41333527/pexels-photo-41333527.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940","rating":"4.7","reviews":231,"badge":null,"stock":24},{"id":13,"name":"Luxury Rose Basket","slug":"luxury-rose-basket","category":"Baskets & Plants","price":5999,"oldPrice":7500,"description":"Roses arranged in a beautiful basket with chocolates & greenery. A complete gift — no extra wrapping needed.","image":"https://images.pexels.com/photos/5984784/pexels-photo-5984784.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940","rating":"4.9","reviews":112,"badge":"Gift Ready","stock":7},{"id":14,"name":"Flower Basket Arrangement","slug":"flower-basket","category":"Baskets & Plants","price":4499,"oldPrice":5600,"description":"Mixed flowers in a wicker basket — rustic, elegant & perfect for Eid, housewarming & office gifting.","image":"https://images.pexels.com/photos/30742308/pexels-photo-30742308.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940","rating":"4.8","reviews":94,"badge":null,"stock":11},{"id":15,"name":"Potted Orchid Plant","slug":"potted-orchid","category":"Baskets & Plants","price":2999,"oldPrice":3800,"description":"Live potted orchid in a ceramic pot. Blooms for weeks — a living gift for home & office. Care instructions included.","image":"https://images.pexels.com/photos/40073170/pexels-photo-40073170.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940","rating":"4.8","reviews":68,"badge":"Live Plant","stock":14},{"id":16,"name":"Indoor Money Plant — Ceramic Pot","slug":"money-plant","category":"Baskets & Plants","price":1499,"oldPrice":1999,"description":"Lucky money plant in a beautiful ceramic pot. Symbol of prosperity — ideal for new home, shop & office opening.","image":"https://images.pexels.com/photos/14020920/pexels-photo-14020920.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940","rating":"4.6","reviews":59,"badge":null,"stock":20},{"id":17,"name":"Rose + Cake Combo — Birthday Special","slug":"rose-cake-combo","category":"Cake Combos","price":4999,"oldPrice":6500,"description":"12 red roses + 1 pound fresh cake (chocolate / red velvet / pineapple) + free card. The complete birthday surprise in Islamabad!","image":"https://images.pexels.com/photos/34263114/pexels-photo-34263114.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940","rating":"4.9","reviews":287,"badge":"Bestseller","stock":16},{"id":18,"name":"Flowers + Chocolates Combo","slug":"flowers-chocolates","category":"Cake Combos","price":5499,"oldPrice":7000,"description":"12 roses + imported chocolates box + teddy bear. Sweet combo for anniversary, proposal & Valentine's Day.","image":"https://images.pexels.com/photos/37882179/pexels-photo-37882179.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940","rating":"4.9","reviews":198,"badge":"Romantic","stock":13},{"id":19,"name":"Birthday Surprise Basket","slug":"birthday-surprise","category":"Cake Combos","price":6999,"oldPrice":8800,"description":"Bouquet + cake + chocolates + balloons + card — full surprise package delivered to doorstep. Our #1 birthday order.","image":"https://images.pexels.com/photos/20156595/pexels-photo-20156595.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940","rating":"5.0","reviews":245,"badge":"Full Surprise","stock":10},{"id":20,"name":"Anniversary Special — 24 Roses + Cake","slug":"anniversary-special","category":"Cake Combos","price":7999,"oldPrice":9900,"description":"24 red roses + 1.5 pound cake + chocolates + photo card. Celebrate your special day without leaving home.","image":"https://images.pexels.com/photos/36626346/pexels-photo-36626346.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940","rating":"4.9","reviews":156,"badge":"Anniversary","stock":8},{"id":21,"name":"Get Well Soon Bouquet","slug":"get-well-soon","category":"Special Occasions","price":2199,"oldPrice":2800,"description":"Cheerful mixed bouquet with a 'Get Well Soon' card. Brighten someone's day in hospital or at home.","image":"https://images.pexels.com/photos/39632185/pexels-photo-39632185.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940","rating":"4.7","reviews":83,"badge":null,"stock":19},{"id":22,"name":"Eid / Festive Bouquet","slug":"eid-bouquet","category":"Special Occasions","price":2599,"oldPrice":3300,"description":"Festive mixed bouquet perfect for Eid, wedding & dawat visits. Fresh seasonal flowers with premium wrapping.","image":"https://images.pexels.com/photos/34345135/pexels-photo-34345135.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940","rating":"4.8","reviews":121,"badge":"Festive","stock":21},{"id":23,"name":"Baby's Breath Bouquet — Soft & Sweet","slug":"babys-breath","category":"Special Occasions","price":1599,"oldPrice":2100,"description":"Soft baby's breath with roses — gentle, sweet & dreamy. Lovely for baby shower, new mom & bridal gifts.","image":"https://images.pexels.com/photos/22604232/pexels-photo-22604232.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940","rating":"4.7","reviews":92,"badge":null,"stock":26},{"id":24,"name":"Wedding / Bridal Bouquet","slug":"bridal-bouquet","category":"Special Occasions","price":8999,"oldPrice":12000,"description":"Custom bridal bouquet — white roses, lilies & orchids made to match your dress. Order 2 days in advance for perfection.","image":"https://images.pexels.com/photos/7876084/pexels-photo-7876084.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940","rating":"5.0","reviews":47,"badge":"Custom","stock":5}],"c":["All","Rose Bouquets","Mixed Bouquets","Baskets & Plants","Cake Combos","Special Occasions"],"a":["F-6","F-7","F-8","F-10","F-11","F-13","F-14","F-15","F-16","F-17","G-6","G-7","G-8","G-9","G-10","G-11","G-13","G-14","G-15","H-8","H-9","H-10","H-11","H-13","I-8","I-9","I-10","I-11","I-14","E-7","E-11","E-12","D-12","D-17","B-17","CBR Town","Bahria Town Phase 7/8 (ISB)","DHA Phase 2 (ISB)","Blue Area","Jinnah Avenue","Saddar Rawalpindi","Rawalpindi Cantt","Bahria Town Rawalpindi","DHA Rawalpindi","Westridge Rawalpindi","Adiala Road Rawalpindi","Chaklala Rawalpindi","Tench Bhata Rawalpindi","Peshawar Road Rawalpindi","Kutchery Chowk Rawalpindi","Committee Chowk Rawalpindi","Satellite Town Rawalpindi","Asghar Mall Road Rawalpindi","Other (Islamabad / Rawalpindi)"]};
+const WA="923101517218", fmt=n=>"Rs "+n.toLocaleString("en-PK");
+let cat="All",cart=[];
+try{cart=JSON.parse(localStorage.getItem("igf-cart")||"[]")}catch(e){}
+const $=id=>document.getElementById(id);
+const save=()=>{try{localStorage.setItem("igf-cart",JSON.stringify(cart))}catch(e){}};
+$("chips").innerHTML=D.c.map(c=>`<button class="chip" data-c="${c}">${c}</button>`).join("");
+$("area").innerHTML=D.a.map(a=>`<option>${a}</option>`).join("");
+$("dd").min=new Date().toISOString().split("T")[0];
+$("chips").onclick=e=>{if(e.target.dataset.c){cat=e.target.dataset.c;render()}};
+$("q").oninput=render;$("sort").onchange=render;
+
+function render(){
+  document.querySelectorAll(".chip").forEach(b=>b.classList.toggle("on",b.dataset.c===cat));
+  const q=$("q").value.toLowerCase().trim(),s=$("sort").value;
+  let l=D.p.filter(p=>(cat==="All"||p.category===cat)&&(!q||(p.name+p.description+p.category).toLowerCase().includes(q)));
+  if(s==="low")l.sort((a,b)=>a.price-b.price);
+  else if(s==="high")l.sort((a,b)=>b.price-a.price);
+  else if(s==="rating")l.sort((a,b)=>b.rating-a.rating);
+  else l.sort((a,b)=>b.reviews-a.reviews);
+  $("grid").innerHTML=l.length?l.map(p=>`<div class="card"><div class="im" onclick="qv(${p.id})">${p.badge?`<span class="badge">${p.badge}</span>`:""}<img loading="lazy" src="${p.image}" alt="${p.name}"></div>
+  <div class="cb"><h3>${p.name}</h3><div class="rt">⭐ ${p.rating} (${p.reviews} reviews)</div>
+  <div class="pr"><b>${fmt(p.price)}</b>${p.oldPrice?`<s>${fmt(p.oldPrice)}</s>`:""}</div>
+  <div class="acts"><button class="add" onclick="add(${p.id})">Add to Cart</button><button class="wa" onclick="wa(${p.id})">WhatsApp</button></div></div></div>`).join(""):`<div class="empty">No products found 🌸</div>`;
+}
+const P=id=>D.p.find(p=>p.id===id);
+function toast(t){const e=$("toast");e.textContent=t;e.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display="none",2400)}
+function add(id){const i=cart.find(c=>c.id===id);i?i.qty++:cart.push({id,qty:1});save();upd();toast(P(id).name+" added to cart 🌸")}
+function qv(id){const p=P(id);$("qvb").innerHTML=`<button class="x" onclick="closeAll()">×</button><img src="${p.image}" style="width:100%;border-radius:16px;aspect-ratio:4/3;object-fit:cover"><h2 style="margin:12px 0 4px;font-size:22px">${p.name}</h2><div class="rt">⭐ ${p.rating} (${p.reviews} reviews) · ${p.category}</div><p style="margin:10px 0;font-size:14px;color:#57534e">${p.description}</p><div class="pr"><b>${fmt(p.price)}</b>${p.oldPrice?`<s>${fmt(p.oldPrice)}</s>`:""}</div><div class="acts" style="margin-top:14px"><button class="add" onclick="add(${p.id});closeAll()">Add to Cart</button><button class="add" style="background:#14532D" onclick="cart=[{id:${p.id},qty:1}];save();upd();openCo()">Buy Now</button><button class="wa" onclick="wa(${p.id})">WhatsApp</button></div>`;$("qv").classList.add("on")}
+function wa(id){const p=P(id);open(`https://wa.me/${WA}?text=`+encodeURIComponent(`Assalam-o-Alaikum! 🌸 I want to order:\n\n*${p.name}*\nPrice: ${fmt(p.price)}\n\nPlease confirm availability & delivery time in Islamabad / Rawalpindi.`),"_blank")}
+function qty(id,d){const i=cart.find(c=>c.id===id);i.qty=Math.max(1,i.qty+d);save();upd()}
+function del(id){cart=cart.filter(c=>c.id!==id);save();upd()}
+function totals(){const s=cart.reduce((a,c)=>a+P(c.id).price*c.qty,0),f=s?250:0;return{s,f,t:s+f}}
+function upd(){
+  $("cc").textContent=cart.reduce((a,c)=>a+c.qty,0);
+  const t=totals();
+  $("items").innerHTML=cart.length?cart.map(c=>{const p=P(c.id);return `<div class="it"><img src="${p.image}"><div style="flex:1"><b>${p.name}</b><div>${fmt(p.price)}</div><div class="q"><button onclick="qty(${p.id},-1)">−</button> ${c.qty} <button onclick="qty(${p.id},1)">+</button> <button onclick="del(${p.id})" style="margin-left:8px">🗑</button></div></div></div>`}).join(""):`<p class="empty">Your cart is empty 🌸</p>`;
+  $("sum").innerHTML=cart.length?`<div class="row"><span>Subtotal</span><span>${fmt(t.s)}</span></div><div class="row"><span>Delivery</span><span>${t.f?fmt(t.f):"FREE"}</span></div><div class="row"><b>Total</b><b>${fmt(t.t)}</b></div><button class="big" onclick="openCo()">Checkout</button>`:"";
+  $("ct").textContent=fmt(t.t);
+}
+function closeAll(){document.querySelectorAll(".ov").forEach(o=>o.classList.remove("on"))}
+function openCart(){closeAll();$("cart").classList.add("on")}
+function openCo(){if(!cart.length)return;closeAll();upd();$("co").classList.add("on")}
+document.querySelectorAll(".ov").forEach(o=>o.addEventListener("click",e=>{if(e.target===o)closeAll()}));
+function place(e){
+  e.preventDefault();if(!cart.length)return;
+  const f=Object.fromEntries(new FormData($("f"))),t=totals(),code="IGF-"+Date.now().toString(36).toUpperCase().slice(-6);
+  const items=cart.map(c=>{const p=P(c.id);return `• ${p.name} × ${c.qty} = ${fmt(p.price*c.qty)}`}).join("\n");
+  const msg=`🌸 *New Order — ${code}*\n\n👤 *Customer:* ${f.customerName}\n📞 *Phone:* ${f.phone}\n🎁 *Recipient:* ${f.recipientName} (${f.recipientPhone})\n✍️ *From (card):* ${f.senderName||"-"}\n📍 *Address:* ${f.address}, ${f.area}, Islamabad / Rawalpindi\n📅 *Delivery:* ${f.deliveryDate}, ${f.deliveryTime}\n💳 *Payment:* ${f.paymentMethod}\n💌 *Card Message:* ${f.cardMessage||"-"}\n📝 *Notes:* ${f.notes||"-"}\n\n*Items:*\n${items}\n\nSubtotal: ${fmt(t.s)}\nDelivery: ${t.f?fmt(t.f):"FREE"}\n*Total: ${fmt(t.t)}*`;
+  open(`https://wa.me/${WA}?text=`+encodeURIComponent(msg),"_blank");
+  cart=[];save();upd();closeAll();$("f").reset();toast("Order "+code+" ready — send it on WhatsApp ✅");
+}
+render();upd();
+</script>
+</body>
+</html>
